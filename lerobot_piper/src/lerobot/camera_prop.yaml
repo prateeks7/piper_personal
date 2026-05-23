@@ -1,0 +1,27 @@
+camera_setting:
+- auto_exposure: 1.0
+  auto_forcus: -1.0
+  auto_whitebalance: 0.0
+  brightness: 30.0
+  exposure: 190.0
+  focus: -1.0
+  fps: 30.0
+  gain: 20.0
+  hue: -1.0
+  mode: 0.0
+  path_or_index: /dev/video4
+  temperature: 6000.0
+  zoom: -1.0
+- auto_exposure: 1.0
+  auto_forcus: -1.0
+  auto_whitebalance: 0.0
+  brightness: 30.0
+  exposure: 190.0
+  focus: -1.0
+  fps: 30.0
+  gain: 20.0
+  hue: -1.0
+  mode: 0.0
+  path_or_index: /dev/video12
+  temperature: 6000.0
+  zoom: -1.0
